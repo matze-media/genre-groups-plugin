@@ -25,16 +25,10 @@ On the Volumio device, once:
 ```bash
 ssh volumio@YOUR_VOLUMIO_IP
 git clone https://github.com/volumio/volumio-plugins-sources.git
+git clone https://github.com/matze-media/genre-groups-plugin.git ~/volumio-plugins-sources/genre_groups
 ```
 
-From the root of this repo:
-
-```bash
-scp -r volumio_plugins/music_service/genre_groups \
-  volumio@YOUR_VOLUMIO_IP:~/volumio-plugins-sources/genre_groups
-```
-
-Back on the Volumio device:
+Then, still on the Volumio device:
 
 ```bash
 cd ~/volumio-plugins-sources/genre_groups
